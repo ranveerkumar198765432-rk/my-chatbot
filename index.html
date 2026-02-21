@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Marcus AI</title>
+<style>
+body { background:black; color:white; font-family:Arial; text-align:center; }
+#chat { width:90%; height:400px; margin:auto; border:1px solid gray; overflow-y:auto; padding:10px;}
+input { width:70%; padding:10px;}
+button { padding:10px; background:cyan; border:none;}
+</style>
+</head>
+<body>
+
+<h2>Marcus AI Chatbot</h2>
+<div id="chat"></div>
+<br>
+<input id="msg" placeholder="Type here...">
+<button onclick="send()">Send</button>
+
+<script>
+function send(){
+let text=document.getElementById("msg").value;
+let chat=document.getElementById("chat");
+
+chat.innerHTML += "<p><b>You:</b> "+text+"</p>";
+chat.innerHTML += "<p><b>AI:</b> I am learning... You said: "+text+"</p>";
+
+document.getElementById("msg").value="";
+}
+</script>
+
+</body>
+</html>
